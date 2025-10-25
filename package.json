@@ -1,0 +1,47 @@
+{
+    "name": "project-x-api",
+    "version": "0.1.0",
+    "description": "Backend API for Project X (mock of voice AI platform)",
+    "main": "dist/app.js",
+    "scripts": {
+        "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
+        "build": "tsc",
+        "start": "node dist/app.js",
+        "lint": "eslint . --ext .ts",
+        "lint:fix": "eslint . --ext .ts --fix",
+        "format": "prettier --write 'src/**/*.{ts,js,json,md}'",
+        "test": "jest --coverage"
+    },
+    "keywords": [
+        "nodejs",
+        "typescript",
+        "dynamoose",
+        "api"
+    ],
+    "author": "Your Name",
+    "license": "MIT",
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.3",
+        "dynamoose": "^4.0.4",
+        "express": "^5.1.0",
+        "morgan": "^1.10.1",
+        "uuid": "^13.0.0"
+    },
+    "devDependencies": {
+        "@types/cors": "^2.8.19",
+        "@types/express": "^5.0.4",
+        "@types/jest": "^30.0.0",
+        "@types/morgan": "^1.9.10",
+        "@types/node": "^24.9.1",
+        "@typescript-eslint/eslint-plugin": "^8.46.2",
+        "@typescript-eslint/parser": "^8.46.2",
+        "eslint": "^9.38.0",
+        "eslint-config-prettier": "^10.1.8",
+        "jest": "^30.2.0",
+        "prettier": "^3.6.2",
+        "ts-node": "^10.9.2",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^5.9.3"
+    }
+}
